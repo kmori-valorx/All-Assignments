@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="All Test Suite">
+
+    <test name="Assignment-Wave Tests" verbose="2" preserve-order="true">
+
+        <classes>
+
+            <class name="com.assignmentwave.tests.GridFieldPickerTest">
+                <methods>
+                    <include name="addFieldToGrid"/>
+                    <include name="removeFieldFromGrid"/>
+                </methods>
+            </class>
+
+<!--            <class name="com.assignmentwave.tests.SmokeTest">-->
+<!--                <methods>-->
+<!--                    <include name="verifyBrowserLaunch"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+
+        </classes>
+
+    </test>
+
+</suite>

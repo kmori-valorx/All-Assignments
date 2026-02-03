@@ -1,0 +1,424 @@
+2026-02-02 23:05:41 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-02 23:05:41 INFO  GridFieldPickerTest - Fields to add: [Test_Company__c, Test_Age__c]
+2026-02-02 23:05:41 INFO  GridPage - Clicking on Grid button
+2026-02-02 23:05:42 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-02 23:05:42 INFO  GridPage - Opening view menu (three dots)
+2026-02-02 23:05:47 INFO  GridPage - Clicking on Add Fields button
+2026-02-02 23:05:47 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-02 23:05:47 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:05:47 INFO  FieldPickerPage - Checking field: Test_Company__c
+2026-02-02 23:05:47 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:05:47 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:05:47 INFO  FieldPickerPage - Checking field: Test_Age__c
+2026-02-02 23:05:47 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:05:48 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-02 23:05:48 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-02 23:05:48 INFO  GridValidator - Verifying field 'Test_Company__c' is present in grid
+2026-02-02 23:05:48 INFO  GridValidator - Current grid headers: [Test AgeFF, Test Age, Test Company]
+2026-02-02 23:13:21 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-02 23:13:21 INFO  GridFieldPickerTest - Fields to add: [Test_Company__c, Test_Age__c]
+2026-02-02 23:13:21 INFO  GridPage - Clicking on Grid button
+2026-02-02 23:13:22 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-02 23:13:22 INFO  GridPage - Opening view menu (three dots)
+2026-02-02 23:13:28 INFO  GridPage - Clicking on Add Fields button
+2026-02-02 23:13:28 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-02 23:13:28 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:13:28 INFO  FieldPickerPage - Checking field: Test_Company__c
+2026-02-02 23:13:28 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:13:28 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:13:28 INFO  FieldPickerPage - Checking field: Test_Age__c
+2026-02-02 23:13:28 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:13:28 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-02 23:13:29 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-02 23:13:29 INFO  GridValidator - Verifying field API 'Test_Company__c' with UI label 'Test Company' is present in grid
+2026-02-02 23:13:29 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-02 23:13:29 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-02 23:13:29 INFO  GridValidator - Verifying field API 'Test_Age__c' with UI label 'Test Age' is present in grid
+2026-02-02 23:13:29 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-02 23:13:29 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-02 23:13:29 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-02 23:14:28 INFO  GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+2026-02-02 23:14:28 INFO  GridFieldPickerTest - Fields to remove: [Test_Company__c, Test_Age__c]
+2026-02-02 23:14:28 INFO  GridPage - Clicking on Grid button
+2026-02-02 23:14:29 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-02 23:14:30 INFO  GridPage - Opening view menu (three dots)
+2026-02-02 23:14:34 INFO  GridPage - Clicking on Add Fields button
+2026-02-02 23:14:34 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-02 23:14:34 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:14:34 INFO  FieldPickerPage - Unchecking field: Test_Company__c
+2026-02-02 23:14:34 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:14:34 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:14:34 INFO  FieldPickerPage - Unchecking field: Test_Age__c
+2026-02-02 23:14:34 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:14:34 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-02 23:14:35 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-02 23:14:35 INFO  GridValidator - Verifying field API 'Test_Company__c' with UI label 'Test Company' is NOT present in grid
+2026-02-02 23:14:35 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-02 23:14:35 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-02 23:14:35 INFO  GridValidator - Verifying field API 'Test_Age__c' with UI label 'Test Age' is NOT present in grid
+2026-02-02 23:14:35 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-02 23:14:35 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-02 23:14:35 INFO  GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+2026-02-02 23:15:48 INFO  GridFieldPickerTest - ===== START TEST: Negative – Remove Non-Existing Field(s) =====
+2026-02-02 23:15:48 INFO  GridPage - Clicking on Grid button
+2026-02-02 23:15:48 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-02 23:15:49 INFO  GridPage - Opening view menu (three dots)
+2026-02-02 23:15:52 INFO  GridPage - Clicking on Add Fields button
+2026-02-02 23:15:53 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-02 23:15:53 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Company__c
+2026-02-02 23:15:53 INFO  FieldPickerPage - Field 'Test_Company__c' already unchecked, skipping
+2026-02-02 23:15:53 INFO  FieldPickerPage - Locating checkbox for fieldId: Test_Age__c
+2026-02-02 23:15:53 INFO  FieldPickerPage - Field 'Test_Age__c' already unchecked, skipping
+2026-02-02 23:15:53 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-02 23:15:53 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-02 23:15:53 INFO  GridValidator - Verifying field API 'Test_Company__c' with UI label 'Test Company' is NOT present in grid
+2026-02-02 23:15:53 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-02 23:15:53 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-02 23:15:53 INFO  GridValidator - Verifying field API 'Test_Age__c' with UI label 'Test Age' is NOT present in grid
+2026-02-02 23:15:53 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-02 23:15:53 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-02 23:15:53 INFO  GridFieldPickerTest - ===== END TEST: Negative – Remove Non-Existing Field(s) =====
+2026-02-03 11:13:12 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:13:12 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:13:12 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:13:13 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:13:13 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:13:21 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:13:21 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:13:21 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:13:21 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:13:23 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:13:23 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:13:23 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:13:23 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:13:23 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:13:24 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:13:24 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:13:24 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:13:24 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:13:24 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:13:24 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:14:45 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:14:45 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:14:45 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:14:45 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:14:46 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:14:51 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:14:51 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:14:51 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:14:51 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:14:52 INFO  ActionUtils - Checkbox already checked → skipping
+2026-02-03 11:14:52 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:14:52 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:14:53 INFO  ActionUtils - Checkbox already checked → skipping
+2026-02-03 11:14:53 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:14:53 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:14:53 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:14:53 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:14:53 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:14:53 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:14:53 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:15:10 INFO  GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+2026-02-03 11:15:10 INFO  GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+2026-02-03 11:15:10 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:15:10 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:15:11 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:15:16 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:15:16 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:15:16 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+2026-02-03 11:15:16 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:15:17 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:15:17 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+2026-02-03 11:15:17 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:15:17 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:15:17 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:15:18 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:15:18 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:15:18 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-03 11:15:18 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:15:18 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-03 11:15:18 INFO  GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+2026-02-03 11:15:31 INFO  GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+2026-02-03 11:15:31 INFO  GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+2026-02-03 11:15:31 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:15:32 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:15:32 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:15:36 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:15:37 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:15:37 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+2026-02-03 11:15:37 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:15:38 INFO  ActionUtils - Checkbox already unchecked → skipping
+2026-02-03 11:15:38 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+2026-02-03 11:15:38 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:15:38 INFO  ActionUtils - Checkbox already unchecked → skipping
+2026-02-03 11:15:38 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:15:38 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:15:38 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:15:38 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-03 11:15:38 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:15:38 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-03 11:15:38 INFO  GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+2026-02-03 11:16:21 INFO  GridFieldPickerTest - ===== START TEST: Negative – Remove Non-Existing Field(s) =====
+2026-02-03 11:16:21 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:16:21 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:16:22 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:16:26 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:16:26 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:16:26 INFO  FieldPickerPage - Ensuring field 'Test_ABC__c' is unchecked
+2026-02-03 11:16:26 INFO  ElementUtils - Locating checkbox for fieldId: Test_ABC__c
+2026-02-03 11:17:05 INFO  GridFieldPickerTest - ===== START TEST: Negative – Remove Non-Existing Field(s) =====
+2026-02-03 11:17:05 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:17:06 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:17:06 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:17:10 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:17:10 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:17:10 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+2026-02-03 11:17:10 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:17:11 INFO  ActionUtils - Checkbox already unchecked → skipping
+2026-02-03 11:17:11 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+2026-02-03 11:17:11 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:17:11 INFO  ActionUtils - Checkbox already unchecked → skipping
+2026-02-03 11:17:11 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:17:11 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:17:11 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:17:11 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-03 11:17:11 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:17:11 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-03 11:17:11 INFO  GridFieldPickerTest - ===== END TEST: Negative – Remove Non-Existing Field(s) =====
+2026-02-03 11:20:55 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:20:55 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:20:55 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:20:55 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:20:56 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:20:59 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:20:59 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:20:59 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:20:59 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:21:01 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:21:01 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:21:01 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:21:01 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:21:01 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:21:02 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:21:02 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:21:02 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:21:02 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:21:02 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:21:02 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:22:58 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:22:58 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:22:58 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:22:59 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:22:59 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:23:02 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:23:03 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:23:03 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:23:03 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:23:04 INFO  ActionUtils - Checkbox already checked → skipping
+2026-02-03 11:23:04 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:23:04 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:23:04 INFO  ActionUtils - Checkbox already checked → skipping
+2026-02-03 11:23:04 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:23:04 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:23:04 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:23:04 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:23:04 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:23:04 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:23:04 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:25:28 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:25:28 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:25:28 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:25:29 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:25:30 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:25:33 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:25:33 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:25:33 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:25:33 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:25:35 INFO  ActionUtils - Checkbox already checked → skipping
+2026-02-03 11:25:35 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:25:35 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:25:35 INFO  ActionUtils - Checkbox already checked → skipping
+2026-02-03 11:25:35 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:25:35 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:25:35 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:25:35 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:25:35 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:25:35 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:25:35 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:25:35 INFO  GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+2026-02-03 11:25:35 INFO  GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+2026-02-03 11:25:35 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:25:35 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:25:35 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:25:35 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:25:35 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:25:35 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+2026-02-03 11:25:35 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:25:35 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:25:36 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+2026-02-03 11:25:36 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:25:36 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:25:36 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:25:36 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:25:36 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:25:36 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-03 11:25:36 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:25:36 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-03 11:25:36 INFO  GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+2026-02-03 11:32:08 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:32:08 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:32:08 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:32:09 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:32:09 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:32:13 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:32:13 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:32:13 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:32:13 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:32:14 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:32:14 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:32:14 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:32:14 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:32:15 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:32:15 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:32:15 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:32:15 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:32:15 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:32:15 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:32:15 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:32:15 INFO  GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+2026-02-03 11:32:15 INFO  GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+2026-02-03 11:32:15 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:32:15 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:32:15 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:32:15 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:32:16 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:32:16 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+2026-02-03 11:32:16 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:32:16 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:32:16 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+2026-02-03 11:32:16 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:32:16 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:32:16 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:32:17 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:32:17 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:32:17 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-03 11:32:17 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:32:17 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-03 11:32:17 INFO  GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 3 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-02-03 11:36:30 INFO  Utils - [TestNG] Running:
+  C:\Users\KunjMori\Documents\WaveAutomation\Assignment-Wave\testng.xml
+
+2026-02-03 11:36:30 INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-02-03 11:36:30 INFO  WebDriverThreadLocalContainer - No webdriver is bound to current thread: 1 - let's create a new webdriver
+2026-02-03 11:36:31 INFO  WebDriverFactory - Selenide 7.14.0 / Selenium 4.40.0 / chrome 144.0.7559.110 windows
+2026-02-03 11:36:32 INFO  GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+2026-02-03 11:36:32 INFO  GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+2026-02-03 11:36:32 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:36:32 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:36:33 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:36:37 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:36:37 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:36:37 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+2026-02-03 11:36:37 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:36:38 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:36:38 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+2026-02-03 11:36:38 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:36:38 INFO  ActionUtils - Checkbox is unchecked → checking now
+2026-02-03 11:36:38 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:36:39 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:36:39 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:36:39 INFO  GridValidator - Field 'Test Age' is present in grid
+2026-02-03 11:36:39 INFO  GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+2026-02-03 11:36:39 INFO  GridValidator - Field 'Test Company' is present in grid
+2026-02-03 11:36:39 INFO  GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+2026-02-03 11:36:39 INFO  GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+2026-02-03 11:36:39 INFO  GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+2026-02-03 11:36:39 INFO  GridPage - Clicking on Grid button
+2026-02-03 11:36:39 INFO  GridPage - Clicking on Sidebar toggle to hide sidebar
+2026-02-03 11:36:39 INFO  GridPage - Opening view menu (three dots)
+2026-02-03 11:36:39 INFO  GridPage - Clicking on Add Fields button
+2026-02-03 11:36:39 INFO  FieldPickerPage - Verifying Field Picker is open
+2026-02-03 11:36:39 INFO  FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+2026-02-03 11:36:39 INFO  ElementUtils - Locating checkbox for fieldId: Test_Age__c
+2026-02-03 11:36:39 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:36:40 INFO  FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+2026-02-03 11:36:40 INFO  ElementUtils - Locating checkbox for fieldId: Test_Company__c
+2026-02-03 11:36:40 INFO  ActionUtils - Checkbox is checked → unchecking now
+2026-02-03 11:36:40 INFO  FieldPickerPage - Clicking Update Fields button
+2026-02-03 11:36:40 INFO  FieldPickerPage - Verifying Field Picker is closed
+2026-02-03 11:36:40 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:36:40 INFO  GridValidator - Field 'Test Age' is NOT present in grid
+2026-02-03 11:36:40 INFO  GridValidator - Current grid headers: [TestExcel Name]
+2026-02-03 11:36:40 INFO  GridValidator - Field 'Test Company' is NOT present in grid
+2026-02-03 11:36:40 INFO  GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
+2026-02-03 11:36:41 INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@36681447: 1 ms
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to add: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is checked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox already checked → skipping
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Current grid headers: [TestExcel Name, Test Age, Test Company]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Add Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== START TEST: Remove Field(s) =====
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - Fields to remove: [Test_Age__c, Test_Company__c]
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Grid button
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Sidebar toggle to hide sidebar
+[main] INFO  com.assignmentwave.pages.GridPage - Opening view menu (three dots)
+[main] INFO  com.assignmentwave.pages.GridPage - Clicking on Add Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is open
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Age__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Age__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Ensuring field 'Test_Company__c' is unchecked
+[main] INFO  com.assignmentwave.utils.ElementUtils - Locating checkbox for fieldId: Test_Company__c
+[main] INFO  com.assignmentwave.utils.ActionUtils - Checkbox is checked → unchecking now
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Clicking Update Fields button
+[main] INFO  com.assignmentwave.pages.FieldPickerPage - Verifying Field Picker is closed
+[main] INFO  com.assignmentwave.validators.GridValidator - Current grid headers: [TestExcel Name]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Age' is NOT present in grid
+[main] INFO  com.assignmentwave.validators.GridValidator - Current grid headers: [TestExcel Name]
+[main] INFO  com.assignmentwave.validators.GridValidator - Field 'Test Company' is NOT present in grid
+[main] INFO  com.assignmentwave.tests.GridFieldPickerTest - ===== END TEST: Remove Field(s) =====
